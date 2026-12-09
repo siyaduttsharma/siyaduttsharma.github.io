@@ -29,25 +29,31 @@
     <section>
       <h2>What I do</h2>
       <p>
-        I'm a generalist software engineer with two years of experience across
-        full-stack enterprise systems, CI/CD, and real-time debugging. Right now
-        I'm focused on building AI systems that are reliable and properly
-        evaluated, not just impressive in a demo.
+        I'm a problem solver who loves building things and then watching people
+        actually use them. I've spent 2+ years as a software engineer, and I enjoy
+        every part of the software development lifecycle: understanding the
+        problem, designing and building the solution, shipping it, and keeping
+        it running once it's out in the world.
       </p>
     </section>
 
     <section>
-      <h2>Projects &amp; demos</h2>
+      <h2>Projects</h2>
       <ul class="projects">
         <li>
-          <h3><a href="#">Startup Success Predictor</a></h3>
-          <p>A Flask web app that predicts startup ROI with an XGBoost regression model, including the data preprocessing and feature engineering pipeline behind it.</p>
-          <p class="meta">Python · Flask · XGBoost · <a href="#">Code</a> · <a href="#">Demo</a></p>
+          <h3><a href="https://shelf-1zsf.onrender.com/">SHELF: a media recommender that checks its own answers</a></h3>
+          <p>I log the podcasts, movies and articles I consume, and SHELF recommends what to consume next. Every recommendation passes a three-layer guardrail before you see it: rule checks, live lookups against Wikipedia and Apple Podcasts, and a grounded-reasoning check. Anything that scores under 0.85 gets retried with the reason it failed. It caught 9 of 9 fabricated items in my red-team tests, and it has stayed up through four real production failures, including a retired Gemini model and data loss on restart.</p>
+          <p class="meta">Python · FastAPI · LangChain · Gemini · React · <a href="https://shelf-1zsf.onrender.com/">Live demo</a></p>
         </li>
         <li>
-          <h3><a href="#">TimeScale Creator</a></h3>
-          <p>Rebuilt a Java desktop visualization tool as a web application, making historical timeline data accessible to Purdue University researchers.</p>
-          <p class="meta">React · TypeScript · <a href="#">Code</a> · <a href="#">Demo</a></p>
+          <h3><a href="https://voice-liveness.onrender.com/">Voice Liveness: catching AI voice bots on calls</a></h3>
+          <p>A caller fraud check that asks the caller to respond to three random prompts and scores reaction time and accuracy. It blocked over 95% of my simulated voice-bot and replay attacks. Borderline calls go to a human reviewer instead of locking out a real person.</p>
+          <p class="meta">Python · FastAPI · scikit-learn · WebSockets · React · <a href="https://voice-liveness.onrender.com/">Live demo</a></p>
+        </li>
+        <li>
+          <h3><a href="https://bramble-dc78.onrender.com/">Bramble: a real-time risk-scoring engine</a></h3>
+          <p>A backend that scores security events as they arrive, combining fixed rules with anomaly detection on behavior. Responses stay under 400 ms in my simulated high-volume tests.</p>
+          <p class="meta">Python · REST APIs · caching · <a href="https://bramble-dc78.onrender.com/">Live demo</a></p>
         </li>
       </ul>
     </section>
@@ -58,14 +64,14 @@
         <li>
           <span class="when">2023–2025</span>
           <div>
-            <h3>Oracle — Software Engineer</h3>
-            <p>Built internal tools and full-stack enterprise applications, debugged legacy Java systems in production, and owned CI/CD pipelines.</p>
+            <h3>Software Engineer, Oracle</h3>
+            <p>Started on internal tooling and DevOps, then moved to the Private Cloud Appliance team as a front-end developer, which was my first production front-end work. I built the observability dashboard in React and TypeScript with live data from Prometheus and RabbitMQ. I also built Home Search, set up Terraform deployments for SOA Suite on Kubernetes, and mentored the team's intern.</p>
           </div>
         </li>
         <li>
           <span class="when">2022</span>
           <div>
-            <h3>Activision — Software Engineering Intern</h3>
+            <h3>Software Engineering Intern, Activision</h3>
             <p>Worked on Call of Duty multiplayer, debugging real-time systems.</p>
           </div>
         </li>
