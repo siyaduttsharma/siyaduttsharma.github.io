@@ -124,6 +124,58 @@ section:last-of-type {
   border-bottom: 0;
 }
 
+/* Longer version */
+
+.longer {
+  margin-top: 20px;
+}
+
+.longer summary {
+  display: inline;
+  cursor: pointer;
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  list-style: none;
+}
+
+.longer summary::-webkit-details-marker {
+  display: none;
+}
+
+.longer summary::after {
+  content: " +";
+}
+
+.longer[open] summary::after {
+  content: " \2212";
+}
+
+.longer summary:hover,
+.longer summary:focus-visible {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
+}
+
+.longer .close-label,
+.longer[open] .open-label {
+  display: none;
+}
+
+.longer[open] .close-label {
+  display: inline;
+}
+
+.longer-body {
+  margin-top: 16px;
+}
+
+.longer-body p + p {
+  margin-top: 16px;
+}
+
 /* Projects */
 
 .projects li + li {
