@@ -173,7 +173,7 @@ section:last-of-type {
 }
 
 .longer-body p + p {
-  margin-top: 16px;
+  margin-top: 20px;
 }
 
 /* Projects */
