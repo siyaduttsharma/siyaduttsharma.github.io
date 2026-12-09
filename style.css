@@ -194,6 +194,10 @@ section:last-of-type {
   color: var(--link-hover);
 }
 
+.meta a {
+  white-space: nowrap;
+}
+
 .meta {
   margin-top: 6px;
   color: var(--muted);

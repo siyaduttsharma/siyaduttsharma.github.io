@@ -4,31 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Siya Sharma</title>
-  <meta name="description" content="Software engineer building full-stack systems and evaluated AI applications.">
+  <meta name="description" content="Software engineer building full-stack systems and reliable AI tools.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <main>
     <header>
       <h1>Siya Sharma</h1>
-      <p class="intro">Software engineer building full-stack systems and evaluated AI applications.</p>
+      <p class="intro">Software engineer building full-stack apps and reliable AI tools.</p>
       <nav>
         <a href="https://github.com/siyaduttsharma">GitHub</a>
         <span aria-hidden="true">·</span>
         <a href="https://linkedin.com/in/siyaduttsharma">LinkedIn</a>
         <span aria-hidden="true">·</span>
-        <a href="resume.pdf">Resume (PDF)</a>
+        <a href="Siya_Sharma_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
         <span aria-hidden="true">·</span>
         <a href="mailto:siyasharma.sds@gmail.com">Email</a>
       </nav>
     </header>
 
     <section>
-      <h2>What I do</h2>
+      <h2>About</h2>
       <p>
         I'm a problem solver who loves building things and then watching people
         actually use them. I've spent 2+ years as a software engineer, and I enjoy
@@ -50,13 +50,15 @@
           <p>
             I went to Purdue, and my internship at Activision's High Moon Studios
             was honestly one of the coolest things I've ever done. I even got a
-            credit on Call of Duty: Modern Warfare II.
+            credit on Call of Duty: Modern Warfare II!!
           </p>
           <p>
             Outside of work, I love learning new things. I read a lot of history,
             especially South Asian history, I'm a huge fan of literary fiction, and
             I watch a lot of movies. I like trying out crafts, and my current one is
-            knitting, which I should be doing more of. I also love hiking around the
+            knitting, which I should be doing more of. I also love taking photos, mostly on an
+            old Canon point-and-shoot, and I'm drawn to architecture, street scenes
+            and animals. And I love hiking around the
             Bay, especially in spring, when the hills finally turn green and the
             wildflowers come out. 🌸
           </p>
@@ -68,25 +70,25 @@
       <h2>Projects</h2>
       <ul class="projects">
         <li>
-          <h3><a href="https://shelf-1zsf.onrender.com/">SHELF: a media recommender that checks its own answers</a></h3>
+          <h3><a href="https://shelf-1zsf.onrender.com/" target="_blank" rel="noopener">SHELF: a media recommender that checks its own answers</a></h3>
           <p>I log the podcasts, movies and articles I consume, and SHELF recommends what to consume next. Every recommendation passes a three-layer guardrail before you see it: rule checks, live lookups against Wikipedia and Apple Podcasts, and a grounded-reasoning check. Anything that scores under 0.85 gets retried with the reason it failed. It caught 9 of 9 fabricated items in my red-team tests, and it has stayed up through four real production failures, including a retired Gemini model and data loss on restart.</p>
-          <p class="meta">Python · FastAPI · LangChain · Gemini · React · <a href="https://shelf-1zsf.onrender.com/">Live demo</a></p>
+          <p class="meta">Python · FastAPI · LangChain · Gemini · React · <a href="https://shelf-1zsf.onrender.com/" target="_blank" rel="noopener">Live demo</a></p>
         </li>
         <li>
-          <h3><a href="https://voice-liveness.onrender.com/">Voice Liveness: catching AI voice bots on calls</a></h3>
+          <h3><a href="https://voice-liveness.onrender.com/" target="_blank" rel="noopener">Voice Liveness: catching AI voice bots on calls</a></h3>
           <p>A caller fraud check that asks the caller to respond to three random prompts and scores reaction time and accuracy. It blocked over 95% of my simulated voice-bot and replay attacks. Borderline calls go to a human reviewer instead of locking out a real person.</p>
-          <p class="meta">Python · FastAPI · scikit-learn · WebSockets · React · <a href="https://voice-liveness.onrender.com/">Live demo</a></p>
+          <p class="meta">Python · FastAPI · scikit-learn · WebSockets · React · <a href="https://voice-liveness.onrender.com/" target="_blank" rel="noopener">Live demo</a></p>
         </li>
         <li>
-          <h3><a href="https://bramble-dc78.onrender.com/">Bramble: a real-time risk-scoring engine</a></h3>
+          <h3><a href="https://bramble-dc78.onrender.com/" target="_blank" rel="noopener">Bramble: a real-time risk-scoring engine</a></h3>
           <p>A backend that scores security events as they arrive, combining fixed rules with anomaly detection on behavior. Responses stay under 400 ms in my simulated high-volume tests.</p>
-          <p class="meta">Python · REST APIs · caching · <a href="https://bramble-dc78.onrender.com/">Live demo</a></p>
+          <p class="meta">Python · REST APIs · caching · <a href="https://bramble-dc78.onrender.com/" target="_blank" rel="noopener">Live demo</a></p>
         </li>
       </ul>
     </section>
 
     <section>
-      <h2>Journey</h2>
+      <h2>Professional journey</h2>
       <ol class="journey">
         <li>
           <span class="when">2023–2025</span>
@@ -98,8 +100,8 @@
         <li>
           <span class="when">2022</span>
           <div>
-            <h3>Software Engineering Intern, Activision</h3>
-            <p>Worked on Call of Duty multiplayer, debugging real-time systems.</p>
+            <h3>Network Engineering Intern, Activision (High Moon Studios)</h3>
+            <p>Worked on Call of Duty multiplayer networking. I tracked down and removed C++ networking bottlenecks that were breaking real-time play for 500,000+ concurrent players under load, and redesigned a thread-safe telemetry pipeline to handle about 10 million events a day at peak.</p>
           </div>
         </li>
       </ol>
